@@ -68,13 +68,12 @@ This project provides a **data-driven analytics pipeline** that:
 
 ### 🗄️ 4. Data Processing
 
-* Used SQL for querying and aggregations
+* First Clean that dataset
 * Exported cleaned datasets for reporting
 
 ### 📈 5. Visualization
 
 * Charts and graphs in Python
-* Dashboard creation (Excel / BI tools)
 
 ---
 
@@ -83,7 +82,6 @@ This project provides a **data-driven analytics pipeline** that:
 ### 📈 Trend Analysis
 
 * COVID-19 cases show **wave-like patterns** over time
-* Peaks vary across regions
 
 ### 📍 Regional Insights
 
@@ -125,7 +123,6 @@ This project provides a **data-driven analytics pipeline** that:
 
 ✅ API-based data extraction
 ✅ JSON data processing
-✅ SQL-based analysis
 ✅ Time-series visualization
 ✅ Dashboard-ready insights
 
@@ -135,9 +132,8 @@ This project provides a **data-driven analytics pipeline** that:
 
 * Python
 * Pandas, NumPy
-* SQL (MySQL)
 * Matplotlib / Seaborn
-* Excel / Power BI (for dashboards)
+* Excel 
 
 ---
 
@@ -154,9 +150,6 @@ covid-19-data-analysis/
 │
 ├── notebooks/
 │   └── covid_analysis.ipynb
-│
-├── sql/
-│   └── queries.sql
 │
 └── dashboard/
 ```
@@ -184,15 +177,6 @@ jupyter notebook
 * Public health dashboards
 * Government policy support
 * Data storytelling projects
-
----
-
-## 🔮 Future Improvements
-
-* Real-time API integration
-* Interactive dashboard (Streamlit / React)
-* Forecasting using ML models
-* Geo-spatial visualization (maps)
 
 ---
 
